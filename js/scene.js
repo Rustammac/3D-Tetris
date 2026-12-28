@@ -133,6 +133,7 @@ NT.scene = (function () {
   scene.add(boardMesh);
   var _m4 = new THREE.Matrix4();
   var _color = new THREE.Color();
+  boardMesh.setColorAt(0, _color.set(0xffffff));
 
   function refreshBoard(board) {
     var n = 0;
